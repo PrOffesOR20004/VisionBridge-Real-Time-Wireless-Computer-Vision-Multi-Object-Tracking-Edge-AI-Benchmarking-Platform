@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-14T10:21:52Z",
+  "environment": {
+    "os": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "python_version": "3.12.3",
+    "torch_version": "2.15.0+cu132",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "frame_source": "Synthetic test frames (60 frames)",
+  "backends": [
+    {
+      "backend": "pytorch",
+      "device": "cuda",
+      "model_name": "yolo11n.pt",
+      "input_resolution": 640,
+      "model_size_mb": 5.35,
+      "num_frames": 60,
+      "total_detections": 0,
+      "average_fps": 100.22,
+      "mean_latency_ms": 9.93,
+      "median_latency_ms": 9.73,
+      "p95_latency_ms": 11.85,
+      "p99_latency_ms": 12.35,
+      "cpu_percent": 19.8,
+      "ram_used_mb": 12334.4,
+      "gpu_memory_used_mb": 1344.0,
+      "gpu_utilization_percent": 37.0
+    },
+    {
+      "backend": "pytorch",
+      "device": "cpu",
+      "model_name": "yolo11n.pt",
+      "input_resolution": 640,
+      "model_size_mb": 5.35,
+      "num_frames": 60,
+      "total_detections": 0,
+      "average_fps": 5.17,
+      "mean_latency_ms": 193.36,
+      "median_latency_ms": 201.4,
+      "p95_latency_ms": 225.53,
+      "p99_latency_ms": 239.32,
+      "cpu_percent": 59.9,
+      "ram_used_mb": 12326.6,
+      "gpu_memory_used_mb": 1344.0,
+      "gpu_utilization_percent": 0.0
+    },
+    {
+      "backend": "onnx",
+      "device": "cpu",
+      "model_name": "yolo11n.pt",
+      "input_resolution": 640,
+      "model_size_mb": 10.21,
+      "num_frames": 60,
+      "total_detections": 0,
+      "average_fps": 14.19,
+      "mean_latency_ms": 70.48,
+      "median_latency_ms": 70.26,
+      "p95_latency_ms": 73.28,
+      "p99_latency_ms": 74.25,
+      "cpu_percent": 55.0,
+      "ram_used_mb": 12401.8,
+      "gpu_memory_used_mb": 1344.0,
+      "gpu_utilization_percent": 0.0
+    }
+  ],
+  "detection_accuracy": {
+    "dataset": "COCO128 (MS COCO 2017 128-image labelled subset, CC-BY 4.0)",
+    "split": "coco128 (128 images, 80 classes)",
+    "imgsz": 640,
+    "device": "cuda",
+    "precision": 0.6637,
+    "recall": 0.5887,
+    "f1_score": 0.624,
+    "map50": 0.6738,
+    "map50_95": 0.5057
+  },
+  "tracking_accuracy": {
+    "frames": 120,
+    "total_gt_instances": 605,
+    "matched_instances": 600,
+    "false_positives": 0,
+    "false_negatives": 5,
+    "id_switches": 4,
+    "track_fragmentations": 2,
+    "mota": 0.9851,
+    "idf1": 0.9925,
+    "methodology": "Controlled 120-frame multi-object sequence with 6 trajectories across all 5 categories, crossing paths, 2-3 frame occlusions, low-confidence dips (0.22-0.31), and Gaussian bbox jitter."
+  },
+  "tensorrt": {
+    "available": false,
+    "reason": "TensorRT Python SDK and system nvcc CUDA toolkit are not installed in this environment; using verified PyTorch CUDA (RTX 3050) and ONNX Runtime backends."
+  }
+}

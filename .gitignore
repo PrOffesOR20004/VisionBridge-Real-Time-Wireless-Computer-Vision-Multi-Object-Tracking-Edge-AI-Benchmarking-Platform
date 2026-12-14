@@ -1,7 +1,72 @@
-node_modules/
+# Environment & secrets
 .env
 .env.*
 !.env.example
+certs/
+*.pem
+*.key
+
+# Python virtual environments & caches
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node & Frontend build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Model weights, datasets & training/eval runs (do not commit large binaries or local datasets)
+backend/models/*.pt
+backend/models/*.onnx
+backend/models/*.engine
+datasets/
+backend/datasets/
+runs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# IDE, OS & logs
 .claude/
+.vscode/
+.idea/
 *.log
 .DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+certs/
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Downloaded model weights
+*.pt
+*.onnx
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
